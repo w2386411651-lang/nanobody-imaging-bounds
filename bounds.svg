@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="416" viewBox="0 0 1040 416" role="img" aria-labelledby="title desc">
+<title id="title">Which paired AUC differences keep their sign?</title>
+<desc id="desc">With missing labels and rounding, blood pool minus lung is positive at two hours. Later minus earlier is negative for lung. The other two comparisons cross zero.</desc>
+<rect width="1040" height="416" fill="#f9faf8"/>
+<g font-family="Arial, sans-serif" fill="#132d35">
+<text x="30" y="38" font-size="25" font-weight="bold">Which AUC differences keep their sign?</text>
+<text x="30" y="67" font-size="16" fill="#46606a">NM-01   /   16 rows   /   4 unknown labels   /   PD-L1 above 1%</text>
+<rect x="20" y="113" width="1000" height="55" rx="7" fill="#e0f3ee"/>
+<path d="M378.0 109V348" stroke="#d7e1e2" stroke-width="1.5"/>
+<text x="378.0" y="100" text-anchor="middle" font-size="15">-0.1</text>
+<path d="M490.0 109V348" stroke="#45606b" stroke-width="1.5"/>
+<text x="490.0" y="100" text-anchor="middle" font-size="15">0</text>
+<path d="M602.0 109V348" stroke="#d7e1e2" stroke-width="1.5"/>
+<text x="602.0" y="100" text-anchor="middle" font-size="15">+0.1</text>
+<path d="M714.0 109V348" stroke="#d7e1e2" stroke-width="1.5"/>
+<text x="714.0" y="100" text-anchor="middle" font-size="15">+0.2</text>
+<path d="M826.0 109V348" stroke="#d7e1e2" stroke-width="1.5"/>
+<text x="826.0" y="100" text-anchor="middle" font-size="15">+0.3</text>
+<text x="31" y="146" font-size="18" font-weight="bold">Blood pool − lung</text>
+<text x="209" y="146" font-size="17" fill="#455f65">2 h</text>
+<path d="M622.36 140H810.00" stroke="#007466" stroke-width="5"/>
+<circle cx="622.36" cy="140" r="6" fill="#007466"/>
+<text x="622.36" y="128" text-anchor="middle" font-size="16" font-weight="bold" fill="#007466">+0.118</text>
+<circle cx="810.00" cy="140" r="6" fill="#007466"/>
+<text x="810.00" y="128" text-anchor="middle" font-size="16" font-weight="bold" fill="#007466">+0.286</text>
+<text x="31" y="206" font-size="18" font-weight="bold">Blood pool − lung</text>
+<text x="209" y="206" font-size="17" fill="#455f65">1 h</text>
+<path d="M388.18 200H703.33" stroke="#506479" stroke-width="5"/>
+<circle cx="388.18" cy="200" r="6" fill="#506479"/>
+<text x="388.18" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#506479">-0.091</text>
+<circle cx="703.33" cy="200" r="6" fill="#506479"/>
+<text x="703.33" y="188" text-anchor="middle" font-size="16" font-weight="bold" fill="#506479">+0.190</text>
+<text x="31" y="266" font-size="18" font-weight="bold">2 h − 1 h</text>
+<text x="209" y="266" font-size="17" fill="#455f65">Blood pool</text>
+<path d="M378.00 260H714.00" stroke="#506479" stroke-width="5"/>
+<circle cx="378.00" cy="260" r="6" fill="#506479"/>
+<text x="378.00" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#506479">-0.100</text>
+<circle cx="714.00" cy="260" r="6" fill="#506479"/>
+<text x="714.00" y="248" text-anchor="middle" font-size="16" font-weight="bold" fill="#506479">+0.200</text>
+<text x="31" y="326" font-size="18" font-weight="bold">2 h − 1 h</text>
+<text x="209" y="326" font-size="17" fill="#455f65">Lung</text>
+<path d="M322.00 320H424.67" stroke="#984714" stroke-width="5"/>
+<circle cx="322.00" cy="320" r="6" fill="#984714"/>
+<text x="322.00" y="308" text-anchor="middle" font-size="16" font-weight="bold" fill="#984714">-0.150</text>
+<circle cx="424.67" cy="320" r="6" fill="#984714"/>
+<text x="424.67" y="308" text-anchor="middle" font-size="16" font-weight="bold" fill="#984714">-0.058</text>
+<path d="M30 363H1010" stroke="#cad8d9"/>
+<text x="30" y="392" font-size="16" fill="#455f65">Lines connect attainable extrema under shared labels and rounding. They do not measure sampling uncertainty.</text>
+</g>
+</svg>
