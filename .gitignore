@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+inputs/
+*.xml
+*.csv
+*.xlsx
+*.pdf
+.DS_Store
