@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="604" viewBox="0 0 1040 604" role="img" aria-labelledby="title desc">
+<title id="title">HER2 PET 复扫后的病灶间摄取差异</title>
+<desc id="desc">七人的大差距都持续。是否为同一对病灶，取决于资料覆盖。</desc>
+<rect width="1040" height="604" fill="#f6f8f8"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#183e49">
+<text x="38" y="41" fill="#0b756b" text-anchor="start" font-size="16" font-weight="700">HER2   /   PET       ·       重复扫描</text>
+<text x="38" y="86" fill="#183e49" text-anchor="start" font-size="32" font-weight="700">两处病灶之间的大差距，复扫后还在吗？</text>
+<text x="38" y="122" fill="#183e49" text-anchor="start" font-size="18" font-weight="400">14 人有两次完整的最高值和最低值。按原研究的探索性定义，SUVpeak 相差超过 3 g/mL 记为大差距。</text>
+<path d="M37 149H1000" stroke="#c6d6d8"/>
+<text x="38" y="181" fill="#183e49" text-anchor="start" font-size="21" font-weight="700">初扫有大差距的 7 人</text>
+<text x="996" y="181" fill="#45707b" text-anchor="end" font-size="16" font-weight="700">保守人数下界</text>
+<text x="38" y="224" fill="#183e49" text-anchor="start" font-size="20" font-weight="700">同一人仍有大差距</text>
+<text x="38" y="251" fill="#42616b" text-anchor="start" font-size="16" font-weight="400">仅依据表 1，两次可以是不同的病灶对。</text>
+<rect x="678" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="712" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="746" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="780" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="814" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="848" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<rect x="882" y="215" width="28" height="28" rx="4" fill="#1b5369"/>
+<text x="995" y="238" fill="#183e49" text-anchor="end" font-size="22" font-weight="700">7 / 7</text>
+<text x="38" y="301" fill="#183e49" text-anchor="start" font-size="20" font-weight="700">同一对病灶，高低可对调</text>
+<text x="38" y="328" fill="#42616b" text-anchor="start" font-size="16" font-weight="400">只用极差，假设两次测量同一组病灶。</text>
+<rect x="678" y="292" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="712" y="292" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="746" y="292" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<rect x="780" y="292" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<rect x="814" y="292" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<rect x="848" y="292" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<rect x="882" y="292" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<text x="995" y="315" fill="#183e49" text-anchor="end" font-size="22" font-weight="700">2 / 7</text>
+<text x="38" y="378" fill="#183e49" text-anchor="start" font-size="20" font-weight="700">同一对病灶，高低方向不变</text>
+<text x="38" y="405" fill="#42616b" text-anchor="start" font-size="16" font-weight="400">再假设图 2 按指定误差覆盖相关病灶，两次相减方向如补表 1。</text>
+<rect x="678" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="712" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="746" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="780" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="814" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="848" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="882" y="369" width="28" height="28" rx="4" fill="#097b6c"/>
+<text x="995" y="392" fill="#183e49" text-anchor="end" font-size="22" font-weight="700">7 / 7</text>
+<text x="38" y="455" fill="#183e49" text-anchor="start" font-size="20" font-weight="700">同一对病灶，高低方向不变</text>
+<text x="38" y="482" fill="#42616b" text-anchor="start" font-size="16" font-weight="400">放宽上一个假设，允许一个病灶完全落在所有读图区间以外。</text>
+<rect x="678" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="712" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="746" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="780" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="814" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="848" y="446" width="28" height="28" rx="4" fill="#097b6c"/>
+<rect x="882" y="446" width="28" height="28" rx="4" fill="#dfE7e9"/>
+<text x="995" y="469" fill="#183e49" text-anchor="end" font-size="22" font-weight="700">6 / 7</text>
+<path d="M37 509H1000" stroke="#c6d6d8"/>
+<text x="38" y="539" fill="#183e49" text-anchor="start" font-size="16" font-weight="400">各行的证据和假设不同，方格只表示人数。图中差异不能证明病灶的 HER2 表达不同。</text>
+<text x="38" y="574" fill="#506c76" text-anchor="start" font-size="15" font-weight="400">来源为 Gondry 等（2024）表 1 和图 2   ·   表值容差 ±0.05 g/mL   ·   图上每侧另加 4 像素   ·   探索性复算</text>
+</g></svg>

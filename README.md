@@ -1,6 +1,12 @@
-# NM-01 nanobody imaging across readers, studies and missing pathology results
+# Nanobody imaging across repeat scans, readers and studies
 
 [中文说明](README.zh-CN.md) · [Methods and assumptions](METHODS.md) · [Exact fractions](results.json)
+
+## HER2 PET on repeat scans
+
+**[Did the same lesions stay far apart?](her2/README.md)** In 14 people with both scans tabulated, seven had an initial uptake gap above 3 g/mL. All seven retained a gap above 3. The report separates this observation from the stronger claim about the same lesion pair. It gives a range-only guarantee, a conditional analysis of the published plot and a check for missing marks. This study uses a different tracer and population from the NM-01 reports below.
+
+## NM-01 reader agreement and comparison across studies
 
 **[How much could a misread chart change the result?](ROBUSTNESS.md)** In a follow-up to v1.3, each reader pair could agree on the top six only after allowing at least three marks per panel to have arbitrary values, in addition to the widest chart tolerance for the rest. For the top 15 or 16, one unrestricted mark was enough. This is a sensitivity calculation. The actual number of errors is unknown.
 
