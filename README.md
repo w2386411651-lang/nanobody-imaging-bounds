@@ -2,6 +2,8 @@
 
 [中文说明](README.zh-CN.md) · [Methods and assumptions](METHODS.md) · [Exact fractions](results.json)
 
+**[Version 1.2 checks a fixed cutoff in a second study](TRANSPORT.md).** On the UK biopsy-matched NM-01 plot, allowing one false positive permits detection of at most 4/10 positives. Matching even the least favorable Shanghai sample rates requires at least 6/10 under the original TPS >1% rule. The report includes a counterexample under ≥1%, small-sample uncertainty and the extra dependencies for reading the chart. The comparison concerns one ratio. It cannot validate the difference between two references discussed below.
+
 **Can four missing pathology results reverse a comparison of two imaging scores?** In [Xing et al.'s NM-01 lung cancer study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6735283/), 16 participants had imaging scores and 12 had an available primary-tumor PD-L1 percentage. At two hours the tumor-to-blood-pool ratio ranked the two groups (above 1% vs at most 1%) better than the tumor-to-lung ratio for **all 16 possible assignments** of the four missing labels.
 
 The paired difference in ROC area (AUC) ranged from **+0.118 to +0.286** after allowing for rounding. This is an exploratory reanalysis of one published table. The range describes attainable extremes in that table. Sampling uncertainty, measurement error beyond rounding and performance in a new population remain open.
@@ -25,7 +27,7 @@ Compute the worst blood-pool AUC and the best lung AUC separately and the differ
 
 **What could change the conclusion?** Reversing one known binary label at a time removes the two-hour guarantee in 2 of 12 scenarios. The minimum falls to −0.100. This hypothetical check gives no evidence of mislabeling. Removing one row at a time preserves the sign in all 16 scenarios. The original question concerned change over time using the full pathology percentages. With printed blood-pool scores, the difference in concordance can range from −7.94 to +16.51 percentage points. The same-time comparison was added after inspecting the initial results.
 
-## Run it
+## Run the original table audit
 
 Python 3.10+ with the standard library. Tested with Python 3.12.14. The first two commands work offline with synthetic examples. The third retrieves the [pinned article XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC6735283.1/PMC6735283.1.xml) into memory, verifies its SHA-256, joins Tables 1 and 3 by identifier and checks [the archived aggregates](results.json).
 
