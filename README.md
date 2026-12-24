@@ -8,6 +8,10 @@ The paired difference in ROC area (AUC) ranged from **+0.118 to +0.286** after a
 
 ![Paired AUC differences under missing labels and rounding. At two hours blood pool minus lung is positive. The change over time for blood pool crosses zero.](bounds.svg)
 
+## Can the tumor count itself be recovered?
+
+**[Version 1.1 adds two counterexamples](NUMERATOR.md).** Hold both ratios fixed. One possible set of unnormalized tumor counts yields AUC at most 31/63, another at least 2/3, across all missing labels and both threshold conventions. The constructions allow rounding and use a single bound on the spread of both reference measurements. The original counts remain unknown. Run `python numerator.py --download` to verify [the exact results](numerator.json).
+
 ## Why pairing matters
 
 Compute the worst blood-pool AUC and the best lung AUC separately and the difference is **−4/33**. Those two extremes require different pathology labels for the same people. Keep each person's label fixed across both scores and the minimum difference becomes **+7/55** at printed precision. Allow each number to move by half its last printed unit and the minimum becomes **+13/110**.
